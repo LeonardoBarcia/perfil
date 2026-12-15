@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Leonardo Barcia | Desarrollador Backend Junior | Java, Spring Boot, C# y .NET</title>
+  <meta name="description" content="Portfolio de Leonardo Barcia, desarrollador Backend Junior en formación: Java, Spring Boot, C#, ASP.NET Core y APIs REST. Busco mi primera oportunidad profesional." />
+  <meta name="author" content="Leonardo Barcia" />
+  <link rel="canonical" href="https://mi-portfolio-leonardo.netlify.app/" />
+  <meta name="theme-color" content="#0d1722" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:title" content="Leonardo Barcia | Desarrollador Backend Junior" />
+  <meta property="og:description" content="Java, Spring Boot, C#, ASP.NET Core y APIs REST. Portfolio y proyectos de un desarrollador backend en formación." />
+  <meta property="og:url" content="https://mi-portfolio-leonardo.netlify.app/" />
+  <meta property="og:image" content="https://mi-portfolio-leonardo.netlify.app/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="site.webmanifest" />
+
+  <!-- Aplica el tema guardado antes de pintar para evitar parpadeo -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        var theme = saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Leonardo Barcia",
+    "jobTitle": "Desarrollador Backend Junior",
+    "url": "https://mi-portfolio-leonardo.netlify.app/",
+    "image": "https://mi-portfolio-leonardo.netlify.app/img/imagenPropia.jpg",
+    "address": { "@type": "PostalAddress", "addressLocality": "Córdoba", "addressCountry": "AR" },
+    "sameAs": [
+      "https://github.com/Barcia-Leonardo",
+      "https://www.linkedin.com/in/leonardo-barcia-32747b230/"
+    ],
+    "knowsAbout": ["Java", "Spring Boot", "Spring Data JPA", "C#", "ASP.NET Core", "Entity Framework Core", "APIs REST", "SQL Server", "Angular"]
+  }
+  </script>
+</head>
+<body>
+  <!-- Íconos reutilizables -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5A11.5 11.5 0 0 0 .5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.02 1.75 2.68 1.25 3.34.95.1-.74.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 6h18v12H3zM3 7l9 7 9-7"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ENCABEZADO / NAVEGACIÓN -->
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#inicio" aria-label="Leonardo Barcia, inicio">LB</a>
+
+      <nav id="menu" class="nav" aria-label="Principal">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#stack">Stack</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#backend">Enfoque backend</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="bar-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Cambiar a tema claro">
+          <svg class="icon" aria-hidden="true"><use href="#i-sun"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+          <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- INICIO -->
+    <section class="section hero" id="inicio" aria-labelledby="titulo-principal">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <h1 id="titulo-principal">Leonardo Barcia</h1>
+          <p class="role"><span>Desarrollador Backend Junior |</span> <span>Java · Spring Boot · C# · .NET</span></p>
+          <p class="lead">Estudiante de la Tecnicatura Universitaria en Programación (UTN FRC), orientado al desarrollo Backend con Java y Spring Boot, y con C# y ASP.NET Core.</p>
+          <p class="status">Busco mi primera oportunidad profesional como desarrollador.</p>
+
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#proyectos">Ver proyectos</a>
+            <a class="btn" href="https://github.com/Barcia-Leonardo" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> GitHub
+            </a>
+            <a class="btn" href="https://www.linkedin.com/in/leonardo-barcia-32747b230/" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg> LinkedIn
+            </a>
+            <a class="btn" href="#contacto">
+              <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg> Contacto
+            </a>
+          </div>
+        </div>
+
+        <!-- Respuesta de API como resumen visual. Es decorativa: el mismo contenido está en texto -->
+        <div class="api-panel" aria-hidden="true">
+          <div class="api-head">
+            <span class="api-method">GET</span>
+            <span class="api-path">/api/desarrolladores/leonardo-barcia</span>
+          </div>
+          <div class="api-status">200 OK<span class="api-type">application/json</span></div>
+<pre class="api-body"><code>{
+  <span class="k">"nombre"</span>: <span class="s">"Leonardo Barcia"</span>,
+  <span class="k">"rol"</span>: <span class="s">"Backend Junior (en formación)"</span>,
+  <span class="k">"backend"</span>: [
+    <span class="s">"Java"</span>, <span class="s">"Spring Boot"</span>,
+    <span class="s">"C#"</span>, <span class="s">"ASP.NET Core"</span>
+  ],
+  <span class="k">"datos"</span>: [<span class="s">"SQL Server"</span>, <span class="s">"JPA"</span>, <span class="s">"EF Core"</span>],
+  <span class="k">"frontend"</span>: <span class="s">"Angular (complemento)"</span>,
+  <span class="k">"busca"</span>: <span class="s">"Primera oportunidad"</span>
+}</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section class="section" id="sobre-mi" aria-labelledby="t-sobre-mi">
+      <div class="wrap">
+        <h2 id="t-sobre-mi">Sobre mí</h2>
+        <div class="about-grid">
+          <img class="photo" src="img/imagenPropia.png" width="240" height="240" alt="Foto de Leonardo Barcia" loading="lazy" decoding="async" />
+          <div class="prose">
+            <p>Soy estudiante de la Tecnicatura Universitaria en Programación de la UTN Facultad Regional Córdoba, orientado al desarrollo <strong>Backend</strong>.</p>
+            <p>Tengo formación y práctica, académica y personal, en el desarrollo de APIs REST con <strong>Java y Spring Boot</strong> y con <strong>C# y ASP.NET Core</strong>. Trabajé con arquitecturas en capas, persistencia de datos mediante ORM, consultas SQL y aplicaciones conectadas a bases de datos.</p>
+            <p>También conozco <strong>Angular y TypeScript</strong> para el desarrollo frontend, y tengo fundamentos de testing con JUnit 5 y Mockito.</p>
+            <p>Sigo fortaleciendo mis conocimientos con proyectos personales y académicos. Valoro el trabajo en equipo y la comunicación clara, y busco mi primera oportunidad profesional como desarrollador.</p>
+            <dl class="facts">
+              <div><dt>Formación</dt><dd>Tecnicatura Universitaria en Programación, UTN FRC (en curso)</dd></div>
+              <div><dt>Ubicación</dt><dd>Córdoba, Argentina</dd></div>
+              <div><dt>Busco</dt><dd>Primera oportunidad como Desarrollador Backend Junior</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STACK -->
+    <section class="section" id="stack" aria-labelledby="t-stack">
+      <div class="wrap">
+        <h2 id="t-stack">Tecnologías y conocimientos</h2>
+        <p class="section-intro">Organizado por área y por nivel de aplicación,  Mi foco principal es el backend con <strong>Java y Spring Boot</strong> y con <strong>C# y .NET</strong>. Angular y TypeScript son un complemento. En testing y en bases de datos no relacionales tengo fundamentos y práctica académica.</p>
+
+        <div class="stack-grid">
+          <article class="stack-group level-main">
+            <header>
+              <h3>Backend con Java</h3>
+              <span class="level">Foco principal</span>
+            </header>
+            <ul class="chips">
+              <li>Java</li>
+              <li>Spring Boot</li>
+              <li>Spring Data JPA</li>
+              <li>Hibernate</li>
+              <li>APIs REST</li>
+              <li>Arquitectura en capas</li>
+              <li>DTOs</li>
+              <li>Maven</li>
+              <li>Spring Security y JWT</li>
+            </ul>
+          </article>
+
+          <article class="stack-group level-main">
+            <header>
+              <h3>Backend con C# y .NET</h3>
+              <span class="level">Foco principal</span>
+            </header>
+            <ul class="chips">
+              <li>C#</li>
+              <li>ASP.NET Core Web API</li>
+              <li>Entity Framework Core</li>
+              <li>LINQ</li>
+            </ul>
+          </article>
+
+          <article class="stack-group level-applied">
+            <header>
+              <h3>Bases de datos</h3>
+              <span class="level">Aplicado en proyectos</span>
+            </header>
+            <dl class="db-list">
+              <div>
+                <dt>SQL Server</dt>
+                <dd>Consultas SQL, JOIN, GROUP BY, relaciones, vistas, procedimientos almacenados y triggers.</dd>
+              </div>
+              <div>
+                <dt>H2</dt>
+                <dd>Utilizada en un proyecto académico.</dd>
+              </div>
+              <div>
+                <dt>MongoDB y Redis</dt>
+                <dd>Fundamentos y prácticas académicas.</dd>
+              </div>
+              <div>
+                <dt>Neo4j y Cassandra</dt>
+                <dd>Conocimientos introductorios.</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="stack-group level-applied">
+            <header>
+              <h3>Frontend</h3>
+              <span class="level">Complemento</span>
+            </header>
+            <ul class="chips">
+              <li>Angular</li>
+              <li>TypeScript</li>
+              <li>JavaScript</li>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>Tailwind CSS</li>
+              <li>RxJS y Observables</li>
+            </ul>
+          </article>
+
+          <article class="stack-group level-extra">
+            <header>
+              <h3>Testing y herramientas</h3>
+              <span class="level">Fundamentos y práctica</span>
+            </header>
+            <ul class="chips">
+              <li>JUnit 5</li>
+              <li>Mockito</li>
+              <li>Postman</li>
+              <li>Swagger / OpenAPI</li>
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>Visual Studio Code</li>
+              <li>IntelliJ IDEA</li>
+            </ul>
+            <p class="group-note">Pruebas unitarias y de integración: fundamentos y práctica académica. Postman: consumo y prueba de APIs REST.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section class="section" id="proyectos" aria-labelledby="t-proyectos">
+      <div class="wrap">
+        <h2 id="t-proyectos">Proyectos</h2>
+        <p class="section-intro">Tres proyectos principales: uno personal y dos académicos, identificados como tales en cada tarjeta.</p>
+
+        <!-- PROYECTO 1 (destacado, personal) -->
+        <article class="project project-featured">
+          <header class="project-head">
+            <h3>Sistema de control de asistencia</h3>
+            <ul class="tags">
+              <li>Proyecto personal</li>
+              <li>Backend</li>
+              <li>En desarrollo</li>
+            </ul>
+          </header>
+          <div class="project-cols">
+            <div>
+              <p>Sistema para registrar y administrar la asistencia de empleados de una empresa de servicios que trabaja en diferentes plantas o fábricas.</p>
+              <p class="project-state"><strong>Estado:</strong> backend en desarrollo, probado con Postman. Todavía no tiene interfaz.</p>
+              <p class="project-state"><strong>Pendiente:</strong> cálculo de horas extra, francos compensatorios, feriados y reportes de horas trabajadas.</p>
+              <ul class="chips">
+                <li>Java</li>
+                <li>Spring Boot</li>
+                <li>Spring Data JPA</li>
+                <li>Spring Security</li>
+                <li>JWT</li>
+                <li>Maven</li>
+                <li>Base de datos relacional</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Funcionalidades y características del diseño</h4>
+              <ul class="feature-list">
+                <li>Autenticación y autorización por roles, con permisos separados para empleados y administradores.</li>
+                <li>Registro de ingresos y egresos.</li>
+                <li>Validación de ubicación geográfica mediante coordenadas.</li>
+                <li>Administración de zonas de trabajo y asociación de las marcaciones con esas zonas.</li>
+                <li>Gestión de jornadas abiertas: el sistema no estima horas de egreso.</li>
+                <li>Correcciones administrativas de marcaciones, sin perder el dato original.</li>
+                <li>Separación por empresa y control de acceso a los datos.</li>
+              </ul>
+            </div>
+          </div>
+          <!-- TODO (URL): pegar acá el enlace al repositorio y descomentar el botón.
+          <footer class="project-links">
+            <a class="btn" href="URL_DEL_REPOSITORIO" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> Código en GitHub
+            </a>
+          </footer>
+          -->
+          <!-- TODO (CAPTURAS): agregar capturas de Postman/Swagger de los endpoints principales. -->
+          <!-- TODO (CONFIRMAR): verificar en el repo cada funcionalidad antes de publicar, en especial "Separación por empresa". -->
+        </article>
+
+        <div class="project-grid">
+          <!-- PROYECTO 2 (académico) -->
+          <article class="project">
+            <header class="project-head">
+              <h3>Sistema de gestión de turnos para estudios de laboratorio</h3>
+              <ul class="tags">
+                <li>Proyecto académico</li>
+                <li>Examen final de Programación III, UTN FRC</li>
+                <li>Full stack</li>
+              </ul>
+            </header>
+            <p>Aplicación full stack para gestionar turnos de estudios de laboratorio. Permite consultar los turnos disponibles, aplicar filtros, reservar turnos y programar la disponibilidad de los extractores.</p>
+            <p class="project-state">Se desarrolló sobre una base proporcionada por la cátedra.</p>
+            <ul class="feature-list">
+              <li>API REST con Spring Boot y arquitectura Controller, Service y Repository, con uso de DTOs.</li>
+              <li>Persistencia con Spring Data JPA y consultas personalizadas y derivadas.</li>
+              <li>Validación de reglas de negocio y programación de turnos en intervalos de 15 minutos.</li>
+              <li>Frontend en Angular con componentes standalone, HttpClient, Observables y filtros mediante parámetros HTTP.</li>
+              <li>Testing: pruebas de controlador con JUnit 5, Mockito y MockMvc (cobertura parcial).</li>
+            </ul>
+            <ul class="chips">
+              <li>Java 17</li>
+              <li>Spring Boot 3.5.3</li>
+              <li>Spring Web</li>
+              <li>Spring Data JPA / Hibernate</li>
+              <li>Maven</li>
+              <li>H2</li>
+              <li>Angular 18</li>
+              <li>TypeScript</li>
+              <li>RxJS</li>
+              <li>Tailwind CSS</li>
+              <li>JUnit 5</li>
+              <li>Mockito</li>
+              <li>MockMvc</li>
+            </ul>
+            
+            <div class="project-links">
+              <a class="btn" href="https://github.com/LeonardoBarcia/Sistema-de-gestion-de-turnos-para-estudios-de-laboratorio" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> Código en GitHub
+              </a>
+            </div>
+            
+          </article>
+
+          <!-- PROYECTO 3 (académico) -->
+          <article class="project">
+            <header class="project-head">
+              <h3>Sistema de gestión de envíos</h3>
+              <ul class="tags">
+                <li>Proyecto académico</li>
+                <li>Examen final de Programación II, UTN FRC</li>
+                <li>Backend</li>
+              </ul>
+            </header>
+            <p>API para la gestión de envíos y sus detalles, con persistencia en SQL Server.</p>
+            <ul class="feature-list">
+              <li>Endpoints REST en ASP.NET Core.</li>
+              <li>Arquitectura en capas: controladores, servicios y repositorios, con interfaces e inyección de dependencias.</li>
+              <li>Persistencia con Entity Framework Core, modelado de entidades y relaciones y configuración de DbContext.</li>
+              <li>Consultas y filtros con LINQ.</li>
+              <li>Documentación y prueba de endpoints con Swagger.</li>
+            </ul>
+            <ul class="chips">
+              <li>C#</li>
+              <li>ASP.NET Core 7</li>
+              <li>Entity Framework Core 7</li>
+              <li>SQL Server</li>
+              <li>LINQ</li>
+              <li>Swagger</li>
+            </ul>
+            
+            <div class="project-links">
+              <a class="btn" href="https://github.com/LeonardoBarcia/Sistema-de-gestion-de-envios" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> Código en GitHub
+              </a>
+            </div>
+            
+          </article>
+        </div>
+
+        <!-- OTROS PROYECTOS: se conservan de la versión anterior del portfolio, en formato compacto -->
+        <h3 class="subhead">Otros proyectos</h3>
+        <ul class="other-projects">
+          <li>
+            <div class="other-title">Sistema de gestión de verdulería</div>
+            <p>Aplicación full stack con backend REST en Spring Boot (Controller, Service y Repository, JPA) y frontend en Angular.</p>
+            <ul class="tags"><li>Proyecto académico</li><li>Java</li><li>Spring Boot</li><li>Angular</li></ul>
+          </li>
+          <li>
+            <div class="other-title">Sistema de gestión de kiosco</div>
+            <p>Gestión de productos, stock y ventas, con varias presentaciones por producto (código de barras) e historial de precios.</p>
+            <ul class="tags"><li>Full stack</li><li>Java</li><li>Spring Boot</li><li>Angular</li></ul>
+          </li>
+          <li>
+            <div class="other-title">Camino de los Corazones</div>
+            <p>Juego del proyecto de la cátedra, con backend en Spring Boot y frontend en Angular.</p>
+            <ul class="tags"><li>Proyecto universitario</li><li>Java</li><li>Spring Boot</li><li>Angular</li></ul>
+          </li>
+          <li>
+            <div class="other-title">Juego de estrategia basado en TEG</div>
+            <p>Lógica del juego y algoritmos para los jugadores controlados por computadora.</p>
+            <ul class="tags"><li>Proyecto académico</li></ul>
+          </li>
+        </ul>
+        <!-- TODO (CONFIRMAR): tipo (personal o académico) y stack de kiosco y TEG; decidir si estos cuatro proyectos se muestran, se amplían o se quitan. -->
+      </div>
+    </section>
+
+    <!-- ENFOQUE BACKEND -->
+    <section class="section" id="backend" aria-labelledby="t-backend">
+      <div class="wrap">
+        <h2 id="t-backend">Cómo abordo el desarrollo backend</h2>
+        <dl class="practices">
+          <div>
+            <dt>Arquitectura en capas</dt>
+            <dd>Separo responsabilidades entre controllers, services y repositories.</dd>
+          </div>
+          <div>
+            <dt>APIs REST</dt>
+            <dd>Diseño y desarrollo de endpoints con Spring Boot y con ASP.NET Core.</dd>
+          </div>
+          <div>
+            <dt>Modelado</dt>
+            <dd>Modelado de entidades y de sus relaciones.</dd>
+          </div>
+          <div>
+            <dt>Persistencia con ORM</dt>
+            <dd>Spring Data JPA con Hibernate y Entity Framework Core.</dd>
+          </div>
+          <div>
+            <dt>Reglas de negocio</dt>
+            <dd>Validación de las reglas de negocio en la capa de servicios.</dd>
+          </div>
+          <div>
+            <dt>Autenticación y autorización</dt>
+            <dd>Manejo de roles y permisos; JWT en mi proyecto personal.</dd>
+          </div>
+          <div>
+            <dt>Consultas y filtros</dt>
+            <dd>Consultas SQL, consultas derivadas y personalizadas en JPA, y filtros con LINQ.</dd>
+          </div>
+          <div>
+            <dt>Pruebas y verificación</dt>
+            <dd>Pruebas con JUnit 5 y Mockito, y verificación de endpoints con Postman y Swagger.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section" id="contacto" aria-labelledby="t-contacto">
+      <div class="wrap">
+        <h2 id="t-contacto">Contacto</h2>
+        <div class="contact-grid">
+          <div>
+            <p class="section-intro">Si tienes una oportunidad Junior en desarrollo backend, o quieres revisar alguno de mis proyectos, escríbeme.</p>
+            <ul class="contact-list">
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+                <a href="mailto:barcialeonardoexequiel@gmail.com">barcialeonardoexequiel@gmail.com</a>
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>
+                <a href="https://www.linkedin.com/in/leonardo-barcia-32747b230/" target="_blank" rel="noopener noreferrer">linkedin.com/in/leonardo-barcia</a>
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+                <a href="https://github.com/Barcia-Leonardo" target="_blank" rel="noopener noreferrer">github.com/Barcia-Leonardo</a>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <form id="formularioContacto" novalidate>
+              <div class="field">
+                <label for="nombre">Nombre</label>
+                <input type="text" name="nombre" id="nombre" autocomplete="name" required />
+              </div>
+              <div class="field">
+                <label for="email">Correo electrónico</label>
+                <input type="email" name="email" id="email" autocomplete="email" required />
+              </div>
+              <div class="field">
+                <label for="mensaje">Mensaje</label>
+                <textarea name="mensaje" id="mensaje" rows="5" required></textarea>
+              </div>
+              <button class="btn btn-primary" type="submit" id="enviar">Enviar mensaje</button>
+            </form>
+            <p id="estadoFormulario" class="form-status" role="status" aria-live="polite" hidden></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>&copy; 2026 Leonardo Barcia. Desarrollador Backend Junior.</p>
+      <a href="#inicio">Volver arriba</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.emailjs.com/dist/email.min.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

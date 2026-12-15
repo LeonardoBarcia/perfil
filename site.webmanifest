@@ -1,0 +1,11 @@
+{
+  "name": "Leonardo Barcia | Desarrollador Backend Junior",
+  "short_name": "Leonardo Barcia",
+  "icons": [
+    { "src": "favicon.svg", "type": "image/svg+xml", "sizes": "any", "purpose": "any" }
+  ],
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0d1722",
+  "theme_color": "#0d1722"
+}

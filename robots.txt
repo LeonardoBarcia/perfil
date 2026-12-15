@@ -1,0 +1,5 @@
+# www.robotstxt.org/
+User-agent: *
+Disallow:
+
+Sitemap: https://mi-portfolio-leonardo.netlify.app/sitemap.xml
