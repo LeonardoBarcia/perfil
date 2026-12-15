@@ -3,7 +3,7 @@
 Portfolio web de **Leonardo Barcia**, Desarrollador Backend Junior en formación (Java, Spring Boot, C#, .NET).
 Presenta el perfil profesional, el stack técnico organizado por nivel de uso y los proyectos académicos y personales.
 
-**Demo:** https://mi-portfolio-leonardo.netlify.app/
+**Demo:** https://leonardobarcia.netlify.app/
 
 ## Tecnologías
 
@@ -35,7 +35,7 @@ Opcionalmente, `npm install` y `npm start` levantan el servidor de desarrollo de
 
 - Email: barcialeonardoexequiel@gmail.com
 - LinkedIn: https://www.linkedin.com/in/leonardo-barcia-32747b230/
-- GitHub: https://github.com/Barcia-Leonardo
+- GitHub: https://github.com/LeonardoBarcia
 
 ## Licencia
 
